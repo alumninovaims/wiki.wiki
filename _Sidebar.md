@@ -1,0 +1,3 @@
+Index - Start here:
+- [Mission and Values](https://github.com/alumninovaims/wiki/wiki/Mission-and-values)
+- [Areas of responsibility](https://github.com/alumninovaims/wiki/wiki/Areas-of-Responsibility)
