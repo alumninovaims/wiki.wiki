@@ -9,6 +9,9 @@ If you are a former Nova IMS student:
 - If you can't find the information you are looking for on the sidebar contact Ivo or Catarina directly or raise an issue! 
 
 Currently, the following areas of responsibility are in place: 
-- Workshops / Talks and Conferences;
-- Mentoring;
-- Social Events;
+- Marketing
+- Social Media
+- Community
+- Mentoring
+- Workshops/Talks
+- Finances
