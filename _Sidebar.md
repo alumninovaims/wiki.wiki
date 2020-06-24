@@ -1,3 +1,5 @@
-# Mission and Values
+#### -  Mission and Values
 
-# Areas of Responsibility
+#### - Areas of Responsibility
+
+#### - Important contacts
