@@ -4,8 +4,8 @@ In Nova IMS Alumni, we have defined about 6 areas of responsibility:
 
 ### Marketing
 
-** Responsible for developing the Nova IMS Alumni brand.
-** Responsible for the coordination of the Alumni Nova IMS website. 
+- Responsible for developing the Nova IMS Alumni brand.
+- Responsible for the coordination of the Alumni Nova IMS website. 
 
 Champion: TBA
 
