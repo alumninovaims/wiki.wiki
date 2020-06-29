@@ -2,42 +2,42 @@
 
 In Nova IMS Alumni, we have defined about 6 areas of responsibility: 
 
-* Marketing
+### Marketing
 
 ** Responsible for developing the Nova IMS Alumni brand.
 ** Responsible for the coordination of the Alumni Nova IMS website. 
 
 Champion: TBA
 
-* Social Media
+### Social Media
 
 - Responsible for managing the social media posts across all relevant platforms.
 - Align communications with Marketing AOR.
 
 Champion: TBA
 
-* Community
+### Community
 
 - Responsible for mapping the Nova IMS community.
 - Responsible for finding potential partners for Alumni Nova IMS.
 
 Champion: TBA
 
-* Mentoring
+### Mentoring
 
 - Responsible for the creation of a mentoring programs for new students.
 - Responsible for the implementation of the mentoring program.
 
 Champion: TBA
 
-* Workshops/Talks
+### Workshops/Talks
 
 - Responsible for the creation of workshops / online meetups / hackathons.
 - Responsible for finding partnerships with existing conferences (remote or non-remote).
 
 Champion: TBA
 
-* Finances
+### Finances
 
 - Responsible for financial support. 
 - Responsible for finding potential partners with community AOR.
