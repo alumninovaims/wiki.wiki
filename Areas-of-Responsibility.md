@@ -20,8 +20,10 @@ Champion: TBA
 
 - Responsible for mapping the Nova IMS community.
 - Responsible for finding potential partners for Alumni Nova IMS.
+- Responsible for finding potential ambassadors/volunteers for Alumni Nova IMS.
+- Organize meetings between former students (build community).
 
-Champion: TBA
+Champion: Ricardo Salgueiro (rmnsalgueiro@gmail.com)
 
 ### Mentoring
 
