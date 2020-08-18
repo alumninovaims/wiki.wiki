@@ -30,7 +30,7 @@ Champion: Ricardo Salgueiro (rmnsalgueiro@gmail.com)
 - Responsible for the creation of a mentoring programs for new students.
 - Responsible for the implementation of the mentoring program.
 
-Champion: TBA
+Champion: Carlos Francisco (carlosmiguelfrancisco@gmail.com)
 
 ### Workshops/Talks
 
