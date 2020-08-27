@@ -37,7 +37,7 @@ Champion: Carlos Francisco (carlosmiguelfrancisco@gmail.com)
 - Responsible for the creation of workshops / online meetups / hackathons.
 - Responsible for finding partnerships with existing conferences (remote or non-remote).
 
-Champion: TBA
+Champion: Cristiana Rosa (cristiana_rosa_79@hotmail.com)
 
 ### Finances
 
