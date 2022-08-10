@@ -7,14 +7,14 @@ In Nova IMS Alumni, we have defined about 6 areas of responsibility:
 - Responsible for developing the Nova IMS Alumni brand.
 - Responsible for the coordination of the Alumni Nova IMS website. 
 
-Champion: TBA
+Champion: Catarina Costa (catarinacavaleirocosta@gmail.com)
 
 ### Social Media
 
 - Responsible for managing the social media posts across all relevant platforms.
 - Align communications with Marketing AOR.
 
-Champion: TBA
+Champion: Catarina Costa (catarinacavaleirocosta@gmail.com)
 
 ### Community
 
