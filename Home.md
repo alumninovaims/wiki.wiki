@@ -9,9 +9,16 @@ If you are a former Nova IMS student:
 - If you can't find the information you are looking for on the sidebar contact Ivo or Catarina directly or raise an issue! 
 
 Currently, the following areas of responsibility are in place: 
-- Marketing
-- Social Media
-- Community
+- Job Posts
+- Data Science Community
+- Data Engineering Community
+- Data Analytics Community
+- Data Leadership Community
+- Product Management Community
+- Community Dinners
+- Ambassadors 
+- Partnerships 
+- Technical Workshops
 - Mentoring
-- Workshops/Talks
-- Finances
+- Social Events (Networking)
+- Talks
