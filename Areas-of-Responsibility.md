@@ -107,7 +107,7 @@ The Technical Workshops team plans and executes workshops focused on technical s
 
 The Mentoring team oversees the mentoring program within an organization. They match mentors and mentees, monitor the progress of mentoring relationships, and provide support to ensure a successful and enriching experience for both parties. 
 
-**Contributors:** (Carlos Francisco)[https://www.linkedin.com/in/carlosmiguelfrancisco?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAava1gB-AuCh_jSfjxkMaby9NaC6DKXi08&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BEKy5VjYNTXioKuiDz8bxTQ%3D%3D]
+**Contributors:** [Carlos Francisco](https://www.linkedin.com/in/carlosmiguelfrancisco?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAava1gB-AuCh_jSfjxkMaby9NaC6DKXi08&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BEKy5VjYNTXioKuiDz8bxTQ%3D%3D)
 
 **OKR**: Organize the mentoring program.
 
