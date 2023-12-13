@@ -97,7 +97,7 @@ The Partnerships team is tasked with identifying and cultivating strategic partn
 
 The Technical Workshops team plans and executes workshops focused on technical skills and knowledge. This role involves coordinating with instructors, securing resources, and ensuring a smooth delivery of workshops to enhance the technical capabilities of participants. 
 
-**Contributors:** TBA
+**Contributors:** [Íris Corrula](https://www.linkedin.com/in/%C3%ADrisccorrula?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACU5ykUBNdZfQPAW2yZ5gYYSWh3JEU9dJuc&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BrLt7OgvhTwyETgSSuljRfQ%3D%3D)
 
 **OKR**: Organize 4 Technical Workshops
 
