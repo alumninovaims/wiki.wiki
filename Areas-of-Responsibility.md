@@ -87,7 +87,7 @@ The Ambassador Recruitment team is responsible for identifying, recruiting, and 
 
 The Partnerships team is tasked with identifying and cultivating strategic partnerships for an organization. They negotiate and manage collaborations with other entities to achieve mutual goals.  
 
-**Contributors:** [Rodrigo Carreiras](https://www.linkedin.com/in/rscarreiras?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABEz6NMBkv-GI2G2t3yAFIrFdhAuCwuEyBg&lipi=urn%3Ali%3Apage%3Asearch_results_generic_index%3Bd5d7d48e-cb6b-47d7-bb74-f30e0a1b1676) 
+**Contributors:** [Rodrigo Carreiras](https://www.linkedin.com/in/rscarreiras?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABEz6NMBkv-GI2G2t3yAFIrFdhAuCwuEyBg&lipi=urn%3Ali%3Apage%3Asearch_results_generic_index%3Bd5d7d48e-cb6b-47d7-bb74-f30e0a1b1676) and [Catarina Nunes](https://www.linkedin.com/in/acatarinanunes?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA1WAYIBJqmjNUayU6Sr1uC0E_9-tb1Uvz8&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BxQ8F1rtSQBSjZzed%2FWVIhQ%3D%3D)
 
 **OKR**: Close 1 partnership per year.
 
