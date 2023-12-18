@@ -16,7 +16,7 @@ At Nova IMS Alumni, we have 13 areas of responsibility:
 
 The Data Science Community oversees the community and shares interesting training, articles and news about Data Science on the slack channel. 
 
-**Contributors:** TBA 
+**Contributors:** [Diogo Diogo](https://www.linkedin.com/in/diogodiogo?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABUS1ukB4FEYFeVblQxETYlrdvb7ikgFOjc&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BBnJDEoVKTlmxE0PksghSkw%3D%3D)
 
 **OKR**: Weekly share on the [Data Science Slack Channel](https://join.slack.com/t/alumninovaims/shared_invite/zt-834hyeur-fqT74st03DiS7cI34XcKWw).
 
