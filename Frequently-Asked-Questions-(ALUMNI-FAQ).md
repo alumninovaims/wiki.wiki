@@ -10,3 +10,5 @@ You can join as an ambassador by following one of two routes:
 You can follow us on [LinkedIn](https://www.linkedin.com/company/alumninovaims/mycompany/verification/?viewAsMember=true) or [Instagram](https://www.instagram.com/nova_ims_alumni/)
 ## Are there any instant message communities I can join? 
 Yes! You can join [Slack](https://join.slack.com/t/alumninovaims/shared_invite/zt-834hyeur-fqT74st03DiS7cI34XcKWw) or Whatsapp [Ivo](https://www.linkedin.com/in/ivobernardo?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAoG6xoB3TBexa_2rKAEWyZq5EaIT4pciMM&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BpjlM6Z81RXioVfJtBGqK4w%3D%3D) your number so that you can be added to the whatsapp group.
+## Where can I check the past and upcoming events of ALUMNI?
+You can check past events [here](https://www.novaims.unl.pt/pt/ensino/alunos/alumni/) and upcoming events in our [Planning Document](https://liveeduisegiunl-my.sharepoint.com/:x:/g/personal/alumni_novaims_unl_pt/EaketYezCsFJkd--L3c48DUBS13bjpiNep-dExQ2U1t5jQ?e=CtGeDI).
