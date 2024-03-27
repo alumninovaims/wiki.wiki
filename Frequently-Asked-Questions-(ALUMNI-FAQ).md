@@ -1,3 +1,5 @@
+## Do I have to pay something to be an ALUMNI member?
+Nope! If you have completed at least one program (Bachelor, PostGrad, Master, PhD) at NOVAIMS, you are part of the community and an official member of the association.
 ## What is the ambassador program?
 The ALUMNI ambassador program is a program where former students can join as contributors of the community. Ambassador guidelines can be seen [here](https://liveeduisegiunl-my.sharepoint.com/:b:/g/personal/alumni_novaims_unl_pt/ES-pkatBfdVIjRMDvpf9jDwBjEBAXFAPK0Cq_Ne9GMnUbg?e=26Tshb).
 ## Are there any teams of ambassadors organizing initiatives?
