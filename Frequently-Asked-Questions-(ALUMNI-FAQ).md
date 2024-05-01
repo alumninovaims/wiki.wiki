@@ -15,3 +15,5 @@ Yes! You can join [Slack](https://join.slack.com/t/alumninovaims/shared_invite/z
 ## Where can I check the past and upcoming events of ALUMNI?
 You can check past events [here](https://www.novaims.unl.pt/pt/ensino/alunos/alumni/) and upcoming events in our [Planning Document](https://liveeduisegiunl-my.sharepoint.com/:x:/g/personal/alumni_novaims_unl_pt/EaketYezCsFJkd--L3c48DUBS13bjpiNep-dExQ2U1t5jQ?e=CtGeDI).
 Also, feel free to add our [Calendar](https://calendar.google.com/calendar/embed?src=c_7c26e2ac7cc91214898c4530be032c55d111f205fde5e88f7eede56b34f8556c%40group.calendar.google.com&ctz=Europe%2FLisbon) to your agenda. The calendar is public and is constantly updated with new events.
+## Do you have a blog?
+Yes we do! And you can contribute by talking to Catarina Mena or Ivo Bernardo. The blog is [here](https://medium.com/@alumninovaims)
