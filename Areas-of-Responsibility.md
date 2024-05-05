@@ -131,6 +131,13 @@ The Talks Organizer is responsible for planning and coordinating talks or speake
 
 **OKR**: Organize 4 Talks per Year. 
 
+### Blog Coordinator: 
+
+The Blog Coordinator is responsible for coordinating blog initiatives and ensuring cadence in Blog Posts, aligned with ALUMNI NOVA IMS mission and vision. The blog can be seen [here](https://alumninovaims.medium.com/)
+
+**Contributors:** [Catarina Mena](https://www.linkedin.com/in/catarina-mena?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACG_5K0BMml_wALaURawJaZwer7WNz2tmKo&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_all%3BeTybDPMdSdyKLcUoFx6BWg%3D%3D)
+
+**OKR**: 4 Posts on the Blog per Month
 
 
  
