@@ -1,6 +1,6 @@
 ## Areas of responsibility 
 
-At Nova IMS Alumni, we have 13 areas of responsibility: 
+At Nova IMS Alumni, we have 14 areas of responsibility: 
 
 ### Job Posts
 
