@@ -17,3 +17,5 @@ You can check past events [here](https://www.novaims.unl.pt/pt/ensino/alunos/alu
 Also, feel free to add our [Calendar](https://calendar.google.com/calendar/embed?src=c_7c26e2ac7cc91214898c4530be032c55d111f205fde5e88f7eede56b34f8556c%40group.calendar.google.com&ctz=Europe%2FLisbon) to your agenda. The calendar is public and is constantly updated with new events.
 ## Do you have a blog?
 Yes we do! And you can contribute by talking to Catarina Mena or Ivo Bernardo. The blog is [here](https://medium.com/@alumninovaims)
+## I want to join the lunch series - how can I do it? 
+Head to our open spreadsheet and join any available slot! Lunches happen on NOVA IMS every friday. You can find the spreadsheet [here](https://liveeduisegiunl-my.sharepoint.com/:x:/g/personal/alumni_novaims_unl_pt/EaZ9lVpKGHdDsvBsyUGdaisBKpkecoHRNxrfj7k6voy2SA?e=G0Bi69)
