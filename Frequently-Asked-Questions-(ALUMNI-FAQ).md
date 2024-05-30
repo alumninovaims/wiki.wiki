@@ -18,4 +18,4 @@ Also, feel free to add our [Calendar](https://calendar.google.com/calendar/embed
 ## Do you have a blog?
 Yes we do! And you can contribute by talking to Catarina Mena or Ivo Bernardo. The blog is [here](https://medium.com/@alumninovaims)
 ## I want to join the lunch series - how can I do it? 
-Head to our open spreadsheet and join any available slot! Lunches happen on NOVA IMS every friday. You can find the spreadsheet [here](https://liveeduisegiunl-my.sharepoint.com/:x:/g/personal/alumni_novaims_unl_pt/EaZ9lVpKGHdDsvBsyUGdaisBKpkecoHRNxrfj7k6voy2SA?e=G0Bi69)
+Head to our open spreadsheet and join any available slot! Lunches happen on NOVA IMS every friday. You can find the spreadsheet [here](https://docs.google.com/spreadsheets/d/1P_9qbFR8ZKRZnwMdu4uN44_0ojUnhOAvWkNaiLVmQYA/edit?usp=sharing)!
